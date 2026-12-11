@@ -11,7 +11,7 @@ Status legend: `[ ]` Pending · `[~]` In Progress · `[x]` Done
 
 ## Phase 2 — Timer Engine
 - [x] `P0` Implement pure timestamp-based timer functions (`services/timer/timerEngine.ts`) and unit tests (`__tests__/timerEngine.test.ts`)
-- [ ] `P0` Implement Zustand `timerStore` and all Focus / Short Break / Long Break transitions (Task 2.2)
+- [x] `P0` Implement Zustand `timerStore` (`stores/timerStore.ts`) and unit tests (`__tests__/timerStore.test.ts`) for Focus / Short Break / Long Break transitions (Task 2.2)
 - [ ] `P0` Implement SQLite `timer_state` persistence and pure `reconcileTimerOnRestore` recovery with tests (Task 2.3)
 
 ## Phase 3 — Timer UI & Lifecycle
