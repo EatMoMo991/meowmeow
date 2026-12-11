@@ -10,9 +10,9 @@ Status legend: `[ ]` Pending · `[~]` In Progress · `[x]` Done
 - [ ] `P0` Verify app boots on Android and iOS simulators (manual verification pending)
 
 ## Phase 2 — Timer Engine
-- [ ] `P0` Implement pure timestamp-based timer functions (`services/timer/`)
-- [ ] `P0` Implement Zustand `timerStore` and all Focus / Short Break / Long Break transitions
-- [ ] `P0` Write unit tests for start, pause, resume, reset, skip, break cycles, zero remaining time, and repeated-completion guards
+- [x] `P0` Implement pure timestamp-based timer functions (`services/timer/timerEngine.ts`) and unit tests (`__tests__/timerEngine.test.ts`)
+- [ ] `P0` Implement Zustand `timerStore` and all Focus / Short Break / Long Break transitions (Task 2.2)
+- [ ] `P0` Implement SQLite `timer_state` persistence and pure `reconcileTimerOnRestore` recovery with tests (Task 2.3)
 
 ## Phase 3 — Timer UI & Lifecycle
 - [ ] `P0` Build Main Focus screen (`app/(tabs)/index.tsx`), `TimerDisplay`, `CircularProgressRing` (`react-native-svg`), controls, and `ModeSelector`
